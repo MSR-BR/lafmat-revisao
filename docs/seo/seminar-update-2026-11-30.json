@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "change": "009",
+  "status": "LOCAL_VALIDATED_APPROVAL_PENDING",
+  "baseCommit": "8fdbb488c7b1a01c1d51f10cd9397e16e304fc8c",
+  "manifest": "LAFMAT-20261130-9A570B407E64",
+  "sources": {
+    "agenda": "User message30/11/2026",
+    "flyer": "User attachment WhatsApp Image2026-11-30 at09.33.27.jpeg",
+    "sha256": "824ed9791d36b7f61a147ae52fe76d4d59b4d486e632f32ee1bc6b2432ec3e6d"
+  },
+  "upcomingSlots": 32,
+  "range": [
+    "2026-12-05",
+    "2027-07-10"
+  ],
+  "editorialChanges": [
+    {
+      "date": "2026-12-12",
+      "field": "affiliation",
+      "value": "Universidad Técnica de Manabí, Ecuador"
+    },
+    {
+      "date": "2027-01-16",
+      "field": "title",
+      "value": "Solid-state recycling of metals: science, technology and commercialization"
+    },
+    {
+      "date": "2027-02-06",
+      "field": "title",
+      "value": "Twist and change: The role of twistronics in photocatalytic water splitting"
+    },
+    {
+      "date": "2027-02-20",
+      "field": "title",
+      "value": "Estructural Evolution and Induced Magnetic Properties of Chalcopyrite-Metal Transition (Fe, Ni, Co, Mn, Cr, V, Nb, Ta) Alloys"
+    }
+  ],
+  "banner": {
+    "date": "2026-12-05",
+    "speaker": "Richard Caraballo",
+    "moderator": "Mario Reis",
+    "asset": "dist/assets/richard-caraballo-2026-12-05.jpg",
+    "placements": "Home and Seminars in EN/PT/ES"
+  },
+  "oldBannerAssetRetained": true,
+  "statusAndHolidayPreservation": true,
+  "existingHistoricalEventsPreserved": true,
+  "testMaintenance": "Replaced assertions fixed to November flyer with current-flyer/date-expiration assertions; no renderer behavior changed",
+  "validation": "PASS static/SEO/Analytics mock/videos/conference/manifest; 32 unique Saturdays; six image placements",
+  "browser": {
+    "preview": "http://127.0.0.1:8765/pt/seminars/",
+    "flyerComplete": true,
+    "documentWidth": 1280,
+    "viewportWidth": 1280,
+    "screenshot": "/Users/marioreis/.codex/visualizations/2026/11/17/01a1eae3-afec-7771-bffa-159658a909da/lafmat-richard-agenda-preview-2026-11-30.jpg"
+  },
+  "publicDeployment": "NOT_RUN",
+  "rollback": "8fdbb48 / LAFMAT-20261130-C16EA58E2432"
+}

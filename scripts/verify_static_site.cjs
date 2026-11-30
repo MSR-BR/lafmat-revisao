@@ -79,9 +79,14 @@ assert.equal(site.siteRoutes.resolve(new URL('https://lafmat.com/pt/members/'),g
 for (const bad of ['/missing/','/videos/1900/','/members/extra/','/conferences/2023/event-home/']) assert.equal(site.siteRoutes.resolve(new URL('https://lafmat.com'+bad),gallery.years),null);
 // Current date is dynamic in the browser and controllable for deterministic static builds.
 const state = {lang:'en',year:'all',country:'',memberQuery:'',galleryQuery:'',galleryChannel:'',galleryLimit:24};
-assert(site.createSiteRenderer(state,{today:'2026-11-24'}).view('home').includes('debora-vasconcelos-2026-11-28.jpg'));
-assert(!site.createSiteRenderer(state,{today:'2026-11-29'}).view('home').includes('debora-vasconcelos-2026-11-28.jpg'));
-assert(!site.createSiteRenderer(state,{today:'2027-08-01'}).view('home').includes('debora-vasconcelos-2026-11-28.jpg'));
+const flyer = site.siteContent.weeklyBanner;
+const afterFlyer = new Date(flyer.date+'T12:00:00Z');
+afterFlyer.setUTCDate(afterFlyer.getUTCDate()+1);
+assert(site.createSiteRenderer(state,{today:flyer.date}).view('home').includes(flyer.image),'Current flyer must appear for its seminar');
+assert(!site.createSiteRenderer(state,{today:afterFlyer.toISOString().slice(0,10)}).view('home').includes(flyer.image),'Expired flyer must not accompany the following seminar');
+const afterCalendar = new Date(site.siteContent.seminars.map(row=>row[0]).sort().at(-1)+'T12:00:00Z');
+afterCalendar.setUTCDate(afterCalendar.getUTCDate()+1);
+assert(!site.createSiteRenderer(state,{today:afterCalendar.toISOString().slice(0,10)}).view('home').includes(flyer.image),'No flyer after the final calendar event');
 const results = site.createSiteRenderer({...state,memberQuery:'Mario Reis'}).memberResults();
 assert(results.members.includes('Mario Reis') && !results.members.includes('J. Albino Aguiar'));
 assert(!/src="assets\//.test(results.members),'Filtered avatar path must remain absolute');

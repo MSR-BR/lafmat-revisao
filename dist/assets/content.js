@@ -1,12 +1,12 @@
 window.siteContent = {
   // Add the supplied flyer here with its corresponding date and a description.
   weeklyBanner: {
-    date: '2026-11-28',
-    image: 'assets/debora-vasconcelos-2026-11-28.jpg',
+    date: '2026-12-05',
+    image: 'assets/richard-caraballo-2026-12-05.jpg',
     alt: {
-      en: 'Flyer for Débora Vasconcelos’s seminar on ultrafast molecular dissociation and solvation effects on molecular fragmentation dynamics, November 28, 2026.',
-      pt: 'Cartaz do seminário de Débora Vasconcelos: Dissociação molecular ultrarrápida: influência da solvatação na dinâmica de fragmentação molecular, em 28 de novembro de 2026.',
-      es: 'Cartel del seminario de Débora Vasconcelos sobre disociación molecular ultrarrápida y la influencia de la solvatación en la dinámica de fragmentación molecular, el 28 de noviembre de 2026.'
+      en: 'Flyer for Richard Javier Caraballo’s seminar: Investigation of caloric effects in polymeric systems via molecular dynamics simulations, December 5, 2026.',
+      pt: 'Cartaz do seminário de Richard Javier Caraballo: Investigation of caloric effects in polymeric systems via molecular dynamics simulations, em 5 de dezembro de 2026.',
+      es: 'Cartel del seminario de Richard Javier Caraballo: Investigation of caloric effects in polymeric systems via molecular dynamics simulations, el 5 de diciembre de 2026.'
     }
   },
   contact: {name: 'Luis De Los Santos Valladares, PhD', email: 'ld301@cam.ac.uk', phone: '+44 (0) 7512825533', tel: '+447512825533'},
@@ -66,17 +66,17 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
 2026-11-21|Johan Triana|Light-driven chemistry for applications in quantum technologies|Universidad Católica del Norte, Chile|Sergio Conejeros
 2026-11-28|Debora Vasconcelos|Dissociação molecular ultrarrápida: influência da solvatação na dinâmica de fragmentação molecular|Universidade Federal do Rio de Janeiro, Brazil|Isaias Gonzaga de Oliveira
 2026-12-05|Richard Caraballo|Investigation of caloric effects in polymeric systems via molecular dynamics simulations|Universidade Federal do Rio de Janeiro (UFRJ), Brazil|Mario Reis
-2026-12-12|Gema Monserrate Zambrano Baque|Efecto de la estructura de la red porosa y del atrapamiento irreversible sobre el transporte de partículas en geles híbridos quitosano–sílice||Juan Primera
+2026-12-12|Gema Monserrate Zambrano Baque|Efecto de la estructura de la red porosa y del atrapamiento irreversible sobre el transporte de partículas en geles híbridos quitosano–sílice|Universidad Técnica de Manabí, Ecuador|Juan Primera
 2026-12-19|Mercedes Cornelius|Decoding spatial-functional Dynamics in Complex systems|Cavendish Laboratory, University of Cambridge, UK
 2026-12-26|||||christmas
 2027-01-02|||||newYear
 2027-01-09|Ismardo Bonalde||Instituto Venezolano de Investigaciones Científicas, Venezuela|José Fermín
-2027-01-16|Deliang Zhang||Northeastern University, Shenyang, China
+2027-01-16|Deliang Zhang|Solid-state recycling of metals: science, technology and commercialization|Northeastern University, Shenyang, China
 2027-01-23|Nestor Haberkhorn||Instituto Balseiro, Argentina|Leandro Tosi|pending
 2027-01-30|Brian Cantor|Complexity in Multicomponent High-Entropy Cantor Alloys|University of Oxford, United Kingdom|Stuart Holmes
-2027-02-06|Darwin Putungwan||University of the Philippines, Los Baños, Philippines
+2027-02-06|Darwin Putungwan|Twist and change: The role of twistronics in photocatalytic water splitting|University of the Philippines, Los Baños, Philippines
 2027-02-13|Xiaoli Zhao||Northeastern University, China
-2027-02-20|Pedro Grima||Universidad de Los Andes, Venezuela
+2027-02-20|Pedro Grima|Estructural Evolution and Induced Magnetic Properties of Chalcopyrite-Metal Transition (Fe, Ni, Co, Mn, Cr, V, Nb, Ta) Alloys|Universidad de Los Andes, Venezuela
 2027-02-27|Rodrigo de Bragança|Non-Reciprocity Phenomena in Superconductor Open Nanotubes and Nanopetals|University of Antwerp, Belgium (previously Universidade Federal de Pernambuco)||recommended|Mihail Croitoru
 2027-03-06|Paulo J. F. Cavalcanti|Helical phase in superconducting heterostructures
 2027-03-13|A. Nikolaev|Magnetic Landau minibands in 2D structures|Moscow State University||recommended|Mihail Croitoru

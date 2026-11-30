@@ -1,0 +1,1 @@
+dist/assets/content.js; dist/assets/richard-caraballo-2026-12-05.jpg; HTML derivados; docs/seo/static-build.json; dist/verification.json; scripts/verify_static_site.cjs (teste de expiração do cartaz independente da edição); HANDOFF.md; recibo e specs009.

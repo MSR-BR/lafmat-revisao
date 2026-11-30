@@ -364,3 +364,18 @@ PO_MAGICO_CHECKPOINT: change008 / candidato local
 PO_MAGICO_DELTA_ADOPTED: preservar inventário histórico, acrescentar alias observado e distinguir índice individual de relatório defasado
 ACTUAL_MODEL: Codex, identificador/reasoning específicos não expostos
 PUBLICATION_STATE: APPROVAL_PENDING
+
+## 30/11/2026 — Change009: lista de convidados e cartaz de05/12
+
+Base atual main8fdbb48, rotina semanal publicou308gravações/274resultados, manifestoC16EA58E2432 (recibo ignorado .cache/youtube-sync/2026-11-30-release.json). Isso sucede os checkpoints antigos de preparação008:41604f9 já foi publicado26/11; validaçõesGoogle iniciadas, recibo .cache/seo-monitoring/2026-11-26-c008-release.json.
+
+Usuário enviou lista até10/07/2027 e cartazRichardCaraballo05/12. Candidato009 atualiza afiliaçãoGema12/12 e títulosDeliang16/01, Darwin06/02, Pedro20/02; demais32datas futuras, feriados/pendências/reservas e histórico preservados. Banner05/12 em home/Seminários3idiomas; moderadorMarioReis eUFRJ preservados. Imagem original1600x900 em assets/richard-caraballo-2026-12-05.jpg, binário idêntico ao anexo. CartazDébora permanece como recurso histórico. Teste estático deixou de exigir cartaz fixo de novembro e verifica vigência/expiração do cartaz atual; renderizador não mudou.
+
+PASS32sábados únicos, seis posições do cartaz, build45páginas, estático3576refs, SEO57/123/1672, Analytics mocks, vídeos308/274, conferência22/dezassets, manifesto652arquivos. PréviaIAB local conferida; cartaz completo e largura semoverflow. Recibo docs/seo/seminar-update-2026-11-30.json e specs009. Candidato LAFMAT-20261130-9A570B407E64; não publicado. Branchcodex/seminars-december-20261130; output/ preservado.
+
+PO_MAGICO_VERSION_USED: v20261111.001, método já carregado; divergência de origem previamente documentada, sem declaração de sincronização remota
+PO_MAGICO_LAST_CHECKED:2026-11-30
+PO_MAGICO_CHECKPOINT: change009 / entrega local para revisão
+PO_MAGICO_DELTA_ADOPTED: atualização editorial a partir da fonte enviada; teste de cartaz independente da edição
+ACTUAL_MODEL: Codex, identificador/reasoning específicos não expostos
+PUBLICATION_STATE: APPROVAL_PENDING

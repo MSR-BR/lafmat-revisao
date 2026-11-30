@@ -1,0 +1,1 @@
+32 datas futuras únicas, todas aos sábados; títulos/afiliação novos na fonte e páginas; cartaz original presente na home e Seminários em EN/PT/ES; data05/12 e moderadorMario Reis; cartaz expirado não aparece no seminário seguinte; verificadores passam. Publicação exige aprovação e posterior provaHTTPS/manifesto/rotas.
