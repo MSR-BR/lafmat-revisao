@@ -1,6 +1,6 @@
 window.youtubeCatalog = {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22T11:55:56.769746+00:00",
+  "updatedAt": "2026-11-30T13:43:44.024880+00:00",
   "channels": [
     {
       "id": "UC6WvDFTjgFk3Q35q4mpaL0g",
@@ -14,6 +14,26 @@ window.youtubeCatalog = {
     }
   ],
   "videos": [
+    {
+      "id": "zZiCaXwSil0",
+      "title": "Tema: Dissociação molecular ultrarrápida: influência da solvatação.. | Prof. Dra. Débora Vasconcelos",
+      "channelId": "UCfiQBBY25mMqY4seHB_fCmg",
+      "publishedAt": "2026-11-28T15:18:21+00:00",
+      "publishedDate": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=zZiCaXwSil0",
+      "duration": 4188,
+      "image": "assets/video-thumbnails/zZiCaXwSil0.jpg"
+    },
+    {
+      "id": "i7L-sARJjYs",
+      "title": "Tema: Dissociação molecular ultrarrápida: influência da solvatação.. | Prof. Dra. Débora Vasconcelos",
+      "channelId": "UC6WvDFTjgFk3Q35q4mpaL0g",
+      "publishedAt": "2026-11-28T15:14:01+00:00",
+      "publishedDate": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=i7L-sARJjYs",
+      "duration": 4188,
+      "image": "assets/video-thumbnails/i7L-sARJjYs.jpg"
+    },
     {
       "id": "jZsFts-jxnc",
       "title": "Tema: Light-driven chemistry for applications in quantum technologies | Dr. Johan Triana.",
