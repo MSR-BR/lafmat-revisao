@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "change": "010",
+  "state": "APPROVED_PRE_RELEASE",
+  "approval": "User expressly requested page update plus commit/push/deploy",
+  "baseCommit": "968e473f3868a92f39bb8e0eaa57f471a675a887",
+  "manifest": "LAFMAT-20261207-B1CB8E98BF11",
+  "bannerDate": "2026-12-12",
+  "speaker": "Gema Monserrate Zambrano Baque",
+  "affiliation": "Universidad Técnica de Manabí, Ecuador",
+  "moderator": "Juan Primera",
+  "asset": "dist/assets/gema-zambrano-2026-12-12.jpg",
+  "source": "User-provided attachment WhatsApp Image2026-12-07 at08.18.44.jpeg",
+  "imageSha256": "9489cd6cb804058b872c01bc069d95f64669081707e21f28d17f1f1dde873913",
+  "sourceImageBytesEqual": true,
+  "agendaSourceUnchanged": true,
+  "upcomingSlots": 31,
+  "sixPlacements": true,
+  "localValidation": "PASS static,SEO,Analytics mocks,videos,conference; only banner source changed",
+  "destination": "https://lafmat.com/",
+  "rollback": "968e473 / LAFMAT-20261130-9A570B407E64",
+  "postReleaseEvidence": ".cache/seo-monitoring/2026-12-07-c010-release.json"
+}

@@ -379,3 +379,16 @@ PO_MAGICO_CHECKPOINT: change009 / entrega local para revisão
 PO_MAGICO_DELTA_ADOPTED: atualização editorial a partir da fonte enviada; teste de cartaz independente da edição
 ACTUAL_MODEL: Codex, identificador/reasoning específicos não expostos
 PUBLICATION_STATE: APPROVAL_PENDING
+
+## 07/12/2026 — Change010: cartaz Gema Zambrano12/12, CPD autorizado
+
+Usuário forneceu o cartaz e pediu expressamente atualizar página comcommit/push/deploy. weeklyBanner agora12/12, imagemoriginal1600x900 em assets/gema-zambrano-2026-12-12.jpg e altEN/PT/ES. RegistroGema/UTM/Ecuador/moderadorJuanPrimera já estava correto e não foi alterado. Agendaeditorial integralpreservada;31sábados futuros depoisde05/12; cartazRichardretidocomoarquivo. Recompiladas45páginas, seis posições docartaz. PASSestático3576refs,SEO57/123/1672,Analyticsmocks,vídeos308/274,conferência22/dezassets, imagem idêntica e fonteexcetobannerinalterada.
+
+Manifestocandidato LAFMAT-20261207-B1CB8E98BF11. Publicaçãoautorizada em https://lafmat.com/ / Vercellafmat-revisao / msr-brs-projects. Recibo de preparação docs/seo/seminar-update-2026-12-07.json e specs010; apósrelease ver .cache/seo-monitoring/2026-12-07-c010-release.json para estado autoritativo. Rollback968e473/9A570B407E64/implantaçãoimkxyuifj. output/ e automaçõespreservados. Checkpoint009prévio jápublicado em968e473; recibofinal .cache/seo-monitoring/2026-11-30-c009-release.json.
+
+PO_MAGICO_VERSION_USED: v20261111.001, método previamente carregado; divergência de origem documentada, sem alegar sincronização remota
+PO_MAGICO_LAST_CHECKED:2026-12-07
+PO_MAGICO_CHECKPOINT: change010 / CPD expressamente autorizado
+PO_MAGICO_DELTA_ADOPTED: cartaz fornecido e pedidoCPD do usuário aplicados ao escopo existente
+ACTUAL_MODEL: Codex; identificador/reasoning específicos nãoexpostos
+PUBLICATION_STATE: APPROVED

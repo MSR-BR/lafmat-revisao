@@ -1,12 +1,12 @@
 window.siteContent = {
   // Add the supplied flyer here with its corresponding date and a description.
   weeklyBanner: {
-    date: '2026-12-05',
-    image: 'assets/richard-caraballo-2026-12-05.jpg',
+    date: '2026-12-12',
+    image: 'assets/gema-zambrano-2026-12-12.jpg',
     alt: {
-      en: 'Flyer for Richard Javier Caraballo’s seminar: Investigation of caloric effects in polymeric systems via molecular dynamics simulations, December 5, 2026.',
-      pt: 'Cartaz do seminário de Richard Javier Caraballo: Investigation of caloric effects in polymeric systems via molecular dynamics simulations, em 5 de dezembro de 2026.',
-      es: 'Cartel del seminario de Richard Javier Caraballo: Investigation of caloric effects in polymeric systems via molecular dynamics simulations, el 5 de diciembre de 2026.'
+      en: 'Flyer for Gema Monserrate Zambrano Baque’s seminar on porous network structure, irreversible trapping and particle transport in chitosan–silica hybrid gels, December 12, 2026.',
+      pt: 'Cartaz do seminário de Gema Monserrate Zambrano Baque sobre estrutura da rede porosa, aprisionamento irreversível e transporte de partículas em géis híbridos de quitosana–sílica, em 12 de dezembro de 2026.',
+      es: 'Cartel del seminario de Gema Monserrate Zambrano Baque: Efecto de la estructura de la red porosa y del atrapamiento irreversible sobre el transporte de partículas en geles híbridos quitosano–sílice, el 12 de diciembre de 2026.'
     }
   },
   contact: {name: 'Luis De Los Santos Valladares, PhD', email: 'ld301@cam.ac.uk', phone: '+44 (0) 7512825533', tel: '+447512825533'},
