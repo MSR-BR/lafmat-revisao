@@ -1,6 +1,6 @@
 window.youtubeCatalog = {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T13:43:44.024880+00:00",
+  "updatedAt": "2026-12-07T12:04:30.017327+00:00",
   "channels": [
     {
       "id": "UC6WvDFTjgFk3Q35q4mpaL0g",
@@ -14,6 +14,26 @@ window.youtubeCatalog = {
     }
   ],
   "videos": [
+    {
+      "id": "jHDDsFGjS-g",
+      "title": "Tema: Investigation of Caloric Effects in Polymeric Systems via... | Prof. Richard Javier Caraballo",
+      "channelId": "UCfiQBBY25mMqY4seHB_fCmg",
+      "publishedAt": "2026-12-06T16:22:08+00:00",
+      "publishedDate": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=jHDDsFGjS-g",
+      "duration": 5365,
+      "image": "assets/video-thumbnails/jHDDsFGjS-g.jpg"
+    },
+    {
+      "id": "0_h2ta8Ds_0",
+      "title": "Tema: Investigation of Caloric Effects in Polymeric Systems via... | Prof. Richard Javier Caraballo",
+      "channelId": "UC6WvDFTjgFk3Q35q4mpaL0g",
+      "publishedAt": "2026-12-06T16:14:54+00:00",
+      "publishedDate": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=0_h2ta8Ds_0",
+      "duration": 5365,
+      "image": "assets/video-thumbnails/0_h2ta8Ds_0.jpg"
+    },
     {
       "id": "zZiCaXwSil0",
       "title": "Tema: Dissociação molecular ultrarrápida: influência da solvatação.. | Prof. Dra. Débora Vasconcelos",
