@@ -67,7 +67,7 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
 2026-11-28|Debora Vasconcelos|Dissociação molecular ultrarrápida: influência da solvatação na dinâmica de fragmentação molecular|Universidade Federal do Rio de Janeiro, Brazil|Isaias Gonzaga de Oliveira
 2026-12-05|Richard Caraballo|Investigation of caloric effects in polymeric systems via molecular dynamics simulations|Universidade Federal do Rio de Janeiro (UFRJ), Brazil|Mario Reis
 2026-12-12|Gema Monserrate Zambrano Baque|Efecto de la estructura de la red porosa y del atrapamiento irreversible sobre el transporte de partículas en geles híbridos quitosano–sílice|Universidad Técnica de Manabí, Ecuador|Juan Primera
-2026-12-19|Mercedes Cornelius|Decoding spatial-functional Dynamics in Complex systems|Cavendish Laboratory, University of Cambridge, UK
+2026-12-19|Mercedes Cornelius|Decoding spatial-functional Dynamics in Complex systems|Cavendish Laboratory, University of Cambridge, UK|Lucía Nitsch
 2026-12-26|||||christmas
 2027-01-02|||||newYear
 2027-01-09|Ismardo Bonalde||Instituto Venezolano de Investigaciones Científicas, Venezuela|José Fermín
@@ -75,7 +75,7 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
 2027-01-23|Nestor Haberkhorn||Instituto Balseiro, Argentina|Leandro Tosi|pending
 2027-01-30|Brian Cantor|Complexity in Multicomponent High-Entropy Cantor Alloys|University of Oxford, United Kingdom|Stuart Holmes
 2027-02-06|Darwin Putungwan|Twist and change: The role of twistronics in photocatalytic water splitting|University of the Philippines, Los Baños, Philippines
-2027-02-13|Xiaoli Zhao||Northeastern University, China
+2027-02-13|Xiaoli Zhao|Multiscale Regulation of Phase Transformations and Deformation Mechanisms in Metastable Titanium Alloys|Northeastern University, China
 2027-02-20|Pedro Grima|Estructural Evolution and Induced Magnetic Properties of Chalcopyrite-Metal Transition (Fe, Ni, Co, Mn, Cr, V, Nb, Ta) Alloys|Universidad de Los Andes, Venezuela
 2027-02-27|Rodrigo de Bragança|Non-Reciprocity Phenomena in Superconductor Open Nanotubes and Nanopetals|University of Antwerp, Belgium (previously Universidade Federal de Pernambuco)||recommended|Mihail Croitoru
 2027-03-06|Paulo J. F. Cavalcanti|Helical phase in superconducting heterostructures

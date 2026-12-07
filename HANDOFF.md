@@ -392,3 +392,16 @@ PO_MAGICO_CHECKPOINT: change010 / CPD expressamente autorizado
 PO_MAGICO_DELTA_ADOPTED: cartaz fornecido e pedidoCPD do usuário aplicados ao escopo existente
 ACTUAL_MODEL: Codex; identificador/reasoning específicos nãoexpostos
 PUBLICATION_STATE: APPROVED
+
+
+## 07/12/2026 — agenda revisada pelo usuário, publicação autorizada
+
+Lista completa comparada com a fonte: somente duas novidades editoriais, Lucía Nitsch como moderadora em19/12 e título de Xiaoli Zhao em13/02: Multiscale Regulation of Phase Transformations and Deformation Mechanisms in Metastable Titanium Alloys. Os31sábados futuros, feriados, pendências e reservas preservados. CartazGema12/12 e catálogo310gravações/275resultados mantidos.
+
+Base c653522 já publicada pela rotina semanal; candidato LAFMAT-20261207-20A2E8E09066. PASS45páginas/3582referências,SEO57URLs/123regras,Analyticsmocks,vídeos e integridade655arquivos. Usuário autorizou atualizar e publicar nesta solicitação. Publicação main → Vercellafmat-revisao / msr-brs-projects / https://lafmat.com/. Recibo final após verificação em .cache/seo-monitoring/2026-12-07-agenda-release.json. Rollback para c653522 / implantação dpl_2fGFH6WMMfDSqUVz4UmM85ZXDrVz. output/ preservado.
+
+PO_MAGICO_VERSION_USED: v20261111.001, método já carregado; divergência de origem previamente registrada, sem alegar sincronização
+PO_MAGICO_LAST_CHECKED:2026-12-07
+PO_MAGICO_CHECKPOINT: change/delivery — revisão editorial de agenda autorizada
+PO_MAGICO_DELTA_ADOPTED: atualização mínima a partir da lista fornecida e publicação solicitada
+ACTUAL_MODEL: Codex; identificador/reasoning específicos nãoexpostos
