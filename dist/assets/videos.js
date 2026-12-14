@@ -1,6 +1,6 @@
 window.youtubeCatalog = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:04:30.017327+00:00",
+  "updatedAt": "2026-12-14T14:30:56.298394+00:00",
   "channels": [
     {
       "id": "UC6WvDFTjgFk3Q35q4mpaL0g",
@@ -14,6 +14,26 @@ window.youtubeCatalog = {
     }
   ],
   "videos": [
+    {
+      "id": "K4UfOmHDAuo",
+      "title": "Tema: Efecto de la estructura de la red porosa y del atrapamiento ... | Gema M. Zambrano Baque",
+      "channelId": "UCfiQBBY25mMqY4seHB_fCmg",
+      "publishedAt": "2026-12-12T14:50:39+00:00",
+      "publishedDate": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=K4UfOmHDAuo",
+      "duration": 3856,
+      "image": "assets/video-thumbnails/K4UfOmHDAuo.jpg"
+    },
+    {
+      "id": "XQ8eQMeKl6w",
+      "title": "Tema: Efecto de la estructura de la red porosa y del atrapamiento ... | Gema M. Zambrano Baque",
+      "channelId": "UC6WvDFTjgFk3Q35q4mpaL0g",
+      "publishedAt": "2026-12-12T14:44:53+00:00",
+      "publishedDate": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=XQ8eQMeKl6w",
+      "duration": 3856,
+      "image": "assets/video-thumbnails/XQ8eQMeKl6w.jpg"
+    },
     {
       "id": "jHDDsFGjS-g",
       "title": "Tema: Investigation of Caloric Effects in Polymeric Systems via... | Prof. Richard Javier Caraballo",
