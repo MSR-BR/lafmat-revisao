@@ -216,3 +216,6 @@ html:not(.js) .nav-submenu {display:none}
   html:not(.js) nav {display:flex;position:static;order:3;flex-basis:100%;box-shadow:none;padding:.75rem 0;flex-direction:row;flex-wrap:wrap}
   .nav-submenu {flex-basis:100%}
 }
+
+.news-gallery {display:grid;gap:1rem;margin-top:1.25rem}
+.news-gallery img {display:block;width:100%;height:auto;border-radius:.65rem}

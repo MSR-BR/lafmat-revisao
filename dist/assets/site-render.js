@@ -127,7 +127,7 @@ function news(article) {
     <div class="news-layout"><div class="news-list">
     ${items.map((item,index)=>`<article class="card card-body" id="item-${index}" tabindex="-1"><p class="kicker">${esc(item.date)}</p><h2>${esc(item.title)}</h2>
       ${item.image ? `<img class="news-photo" src="${esc(item.image)}" alt="${esc(item.imageAlt?.[state.lang])}" loading="lazy">` : ''}
-      <details${article === 'item-'+index ? ' open' : ''}><summary>${t.read}</summary>${paragraphs(item.lines || [])}${(item.links || []).map(([label,url])=>external(url,label)).join(' ')}</details>
+      <details${article === 'item-'+index ? ' open' : ''}><summary>${t.read}</summary>${paragraphs(item.lines || [])}${item.images?.length ? `<div class="news-gallery">${item.images.map(image=>`<img src="${esc(image.src)}" alt="${esc(image.alt?.[state.lang] || '')}" loading="lazy">`).join('')}</div>` : ''}${(item.links || []).map(([label,url])=>external(url,label)).join(' ')}</details>
     </article>`).join('')}
     </div><aside class="card card-body article-search"><h2>${t.articleSearch}</h2><p>${t.articleHelp}</p>
     <form id="article-form" action="https://scholar.google.com/scholar" method="get" target="_blank" rel="noopener noreferrer">

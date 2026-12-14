@@ -405,3 +405,13 @@ PO_MAGICO_LAST_CHECKED:2026-12-07
 PO_MAGICO_CHECKPOINT: change/delivery — revisão editorial de agenda autorizada
 PO_MAGICO_DELTA_ADOPTED: atualização mínima a partir da lista fornecida e publicação solicitada
 ACTUAL_MODEL: Codex; identificador/reasoning específicos nãoexpostos
+
+
+## 14/12/2026 — cartaz19/12 e notícia do Colóquio
+Usuário enviou cinco imagens originais e duas capturas com contexto, pedindo atualizar a página com a palestra semanal e o encontro emNews. Banner19/12 agora Mercedes B.Muwanguzi, nome do novo cartaz (substitui Mercedes Cornelius da agenda anterior), Cambridge e moderaçãoLucíaNitsch mantidas. Notícia em espanhol, idioma da fonte, publicada em14/12 sobre XVIIIColoquioVenezolanodePolímeros emMaracaibo10–11/12:217participantes/171presenciais, seisprêmios e quatromенções especiais, distribuição institucional conforme relato deBlancaRojasdeGascue. Quatro imagens originais do evento, sem publicar capturas deWhatsApp. Renderizador aceita galeria opcional no corpo expansível, com texto escapado e altEN/PT/ES; CSSmínimo, sem serviços novos.
+Base214cb51, rotina semanal já publicou312gravações/276resultados. CandidatoLAFMAT-20261214-FC4F94DDDDDB; PASSestático45/3600refs,SEO57/123/1672,Analyticsmocks,vídeos e integridade662arquivos. PréviaNews e Seminários conferida, quatroimagens e largura semoverflow. Recibo final em .cache/seo-monitoring/2026-12-14-news-release.json. Destino existente main/Vercellafmat-revisao/msr-brs-projects/lafmat.com. Rollback214cb51/dpl_DVG2R1vm87Qq1rEzPfRHJrHEjTvf. output/ preservado.
+PO_MAGICO_VERSION_USED:v20261111.001; método anteriormente carregado, divergência de origem previamente registrada, sem alegar sincronização
+PO_MAGICO_LAST_CHECKED:2026-12-14
+PO_MAGICO_CHECKPOINT:change/delivery — atualização editorial solicitada
+PO_MAGICO_DELTA_ADOPTED:cartaz e notícia da fonte fornecida, com galeria simples e preservação do histórico
+ACTUAL_MODEL:Codex; identificador/reasoning específicos nãoexpostos

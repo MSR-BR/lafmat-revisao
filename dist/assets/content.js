@@ -1,12 +1,12 @@
 window.siteContent = {
   // Add the supplied flyer here with its corresponding date and a description.
   weeklyBanner: {
-    date: '2026-12-12',
-    image: 'assets/gema-zambrano-2026-12-12.jpg',
+    date: '2026-12-19',
+    image: 'assets/mercedes-muwanguzi-2026-12-19.jpg',
     alt: {
-      en: 'Flyer for Gema Monserrate Zambrano Baque’s seminar on porous network structure, irreversible trapping and particle transport in chitosan–silica hybrid gels, December 12, 2026.',
-      pt: 'Cartaz do seminário de Gema Monserrate Zambrano Baque sobre estrutura da rede porosa, aprisionamento irreversível e transporte de partículas em géis híbridos de quitosana–sílica, em 12 de dezembro de 2026.',
-      es: 'Cartel del seminario de Gema Monserrate Zambrano Baque: Efecto de la estructura de la red porosa y del atrapamiento irreversible sobre el transporte de partículas en geles híbridos quitosano–sílice, el 12 de diciembre de 2026.'
+      en: 'Flyer for Mercedes B. Muwanguzi’s seminar, Decoding spatial-functional Dynamics in Complex systems, University of Cambridge, December 19, 2026.',
+      pt: 'Cartaz do seminário de Mercedes B. Muwanguzi, Decoding spatial-functional Dynamics in Complex systems, University of Cambridge, em 19 de dezembro de 2026.',
+      es: 'Cartel del seminario de Mercedes B. Muwanguzi, Decoding spatial-functional Dynamics in Complex systems, University of Cambridge, el 19 de diciembre de 2026.'
     }
   },
   contact: {name: 'Luis De Los Santos Valladares, PhD', email: 'ld301@cam.ac.uk', phone: '+44 (0) 7512825533', tel: '+447512825533'},
@@ -67,7 +67,7 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
 2026-11-28|Debora Vasconcelos|Dissociação molecular ultrarrápida: influência da solvatação na dinâmica de fragmentação molecular|Universidade Federal do Rio de Janeiro, Brazil|Isaias Gonzaga de Oliveira
 2026-12-05|Richard Caraballo|Investigation of caloric effects in polymeric systems via molecular dynamics simulations|Universidade Federal do Rio de Janeiro (UFRJ), Brazil|Mario Reis
 2026-12-12|Gema Monserrate Zambrano Baque|Efecto de la estructura de la red porosa y del atrapamiento irreversible sobre el transporte de partículas en geles híbridos quitosano–sílice|Universidad Técnica de Manabí, Ecuador|Juan Primera
-2026-12-19|Mercedes Cornelius|Decoding spatial-functional Dynamics in Complex systems|Cavendish Laboratory, University of Cambridge, UK|Lucía Nitsch
+2026-12-19|Mercedes B. Muwanguzi|Decoding spatial-functional Dynamics in Complex systems|Cavendish Laboratory, University of Cambridge, UK|Lucía Nitsch
 2026-12-26|||||christmas
 2027-01-02|||||newYear
 2027-01-09|Ismardo Bonalde||Instituto Venezolano de Investigaciones Científicas, Venezuela|José Fermín
@@ -98,7 +98,50 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
 2027-07-03|||||open
 2027-07-10|||||reserved`.split('\n').map(row => row.split('|')),
   // Add new editorial items here in descending date order.
-  news: [],
+  news: [
+  {
+    "date": "2026-12-14",
+    "title": "XVIII Coloquio Venezolano de Polímeros 2026: encuentro científico en Maracaibo",
+    "image": "assets/polimeros-maracaibo-2026-participantes.jpg",
+    "imageAlt": {
+      "es": "Participantes del XVIII Coloquio Venezolano de Polímeros 2026 en Maracaibo.",
+      "pt": "Participantes do XVIII Colóquio Venezuelano de Polímeros 2026 em Maracaibo.",
+      "en": "Participants at the XVIII Venezuelan Polymer Colloquium 2026 in Maracaibo."
+    },
+    "lines": [
+      "El XVIII Coloquio Venezolano de Polímeros se celebró los días 10 y 11 de diciembre de 2026 en Maracaibo, Venezuela. Según la información compartida por Blanca Rojas de Gascue, reunió a 217 participantes, de los cuales 171 asistieron presencialmente.",
+      "Las fotografías recogen presentaciones orales, sesiones de pósteres, intercambios científicos y el cierre del encuentro. La organización contó con la gestión del comité local de INDESCA y la junta directiva de ASOVENP.",
+      "En el cierre se reconoció a diez participantes: seis premios a mejores ponencias orales y pósteres y cuatro menciones especiales. Las personas distinguidas procedían de INDESCA (3), UDO (2), USB (2), ULA (1) e IVIC (2).",
+      "Información y fotografías compartidas con la red por Blanca Rojas de Gascue."
+    ],
+    "images": [
+      {
+        "src": "assets/polimeros-maracaibo-2026-cierre.jpg",
+        "alt": {
+          "es": "Grupo reunido durante el cierre del Coloquio.",
+          "pt": "Grupo reunido no encerramento do Colóquio.",
+          "en": "Group gathered at the closing of the Colloquium."
+        }
+      },
+      {
+        "src": "assets/polimeros-maracaibo-2026-actividades.jpg",
+        "alt": {
+          "es": "Registro de presentaciones orales, pósteres e intercambios científicos del Coloquio.",
+          "pt": "Registro de apresentações, pôsteres e intercâmbios científicos do Colóquio.",
+          "en": "Oral presentations, posters and scientific exchanges during the Colloquium."
+        }
+      },
+      {
+        "src": "assets/polimeros-maracaibo-2026-cartel.jpg",
+        "alt": {
+          "es": "Cartel del XVIII Coloquio Venezolano de Polímeros 2026, celebrado los días 10 y 11 de diciembre.",
+          "pt": "Cartaz do XVIII Colóquio Venezuelano de Polímeros 2026, realizado em 10 e 11 de dezembro.",
+          "en": "Poster of the XVIII Venezuelan Polymer Colloquium 2026, held December 10–11."
+        }
+      }
+    ]
+  }
+],
   // Author records require an identity verified against the member's own profile.
   publications: [],
 };
