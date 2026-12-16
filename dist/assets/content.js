@@ -100,6 +100,20 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
   // Add new editorial items here in descending date order.
   news: [
   {
+  "date": "2026-12-16",
+  "title": "LACSM 2016: un encuentro que sembró las bases de la LAFMAT",
+  "image": "assets/lacsm-2016-lima-cartel.jpg",
+  "imageAlt": {
+    "es": "Cartel de la primera Conferencia Latinoamericana de Superconductividad y Magnetismo, LACSM 2016, celebrada en Lima, Perú, del 24 al 28 de octubre de 2016.",
+    "pt": "Cartaz da primeira Conferência Latino-Americana de Supercondutividade e Magnetismo, LACSM 2016, realizada em Lima, Peru, de 24 a 28 de outubro de 2016.",
+    "en": "Poster of the first Latin American Conference on Superconductivity and Magnetism, LACSM 2016, held in Lima, Peru, October 24–28, 2016."
+  },
+  "lines": [
+    "Hace diez años, del 24 al 28 de octubre de 2016, Lima acogió la primera Conferencia Latinoamericana de Superconductividad y Magnetismo, en la Universidad Nacional Mayor de San Marcos.",
+    "Allí surgió un núcleo de colaboración que, cuatro o cinco años después, daría forma a la LAFMAT como funciona hoy. El comité organizador reunió a investigadores que posteriormente serían fundadores de la red."
+  ]
+},
+  {
     "date": "2026-12-14",
     "title": "XVIII Coloquio Venezolano de Polímeros 2026: encuentro científico en Maracaibo",
     "image": "assets/polimeros-maracaibo-2026-participantes.jpg",

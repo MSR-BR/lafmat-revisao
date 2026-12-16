@@ -415,3 +415,13 @@ PO_MAGICO_LAST_CHECKED:2026-12-14
 PO_MAGICO_CHECKPOINT:change/delivery — atualização editorial solicitada
 PO_MAGICO_DELTA_ADOPTED:cartaz e notícia da fonte fornecida, com galeria simples e preservação do histórico
 ACTUAL_MODEL:Codex; identificador/reasoning específicos nãoexpostos
+
+
+## 16/12/2026 — notícia histórica LACSM2016 autorizada com CPD
+Usuário aprovou o texto em espanhol sobre o encontroLACSM2016 emLima24–28/10/2016 e pediu retirar a expressão de atribuição aLuisdeLosSantosValladares, adicionar cartaz, commit/push/deploy. Publicado como memória dos dezanos do encontro precursor; o texto distingue o núcleo inicial da forma atual daLAFMAT, consolidada quatrooucincoanos depois, sem afirmar fundação formal em2016. Cartaz originalcopiado semedição para assets/lacsm-2016-lima-cartel.jpg; capturasWhatsApp não publicadas. Notíciasanteriores e cartazMercedes19/12 mantidos. Corpoeditorial espanhol e altEN/PT/ES, conforme padrão existente.
+Pasta principal confirmada no catálogoativoCentral: /Users/marioreis/Documents/Developer/lafmat web, identidadeGitbase2d6bb2b e manifestopúblicoFC4F94DDDDDB conferidos. ContextoCentral ainda devolve aliasDropbox histórico; usar pasta principalconformeinstrução. CandidatoLAFMAT-20261216-34DBEA70C622; PASS45páginas/3603referências,SEO57URLs/123regras,Analyticsmocks e integridade663arquivos. Recibo final em .cache/seo-monitoring/2026-12-16-lacsm-release.json. Destinoautorizado main/Vercellafmat-revisao/msr-brs-projects/https://lafmat.com/. Rollback2d6bb2b/dpl_BoQycvzPVtW56CWtyDrWTEXZ2HSg. output/ preservado.
+PO_MAGICO_VERSION_USED:v20261111.001; método anteriormente carregado, divergência de origem registrada, sem alegar sincronização integral
+PO_MAGICO_LAST_CHECKED:2026-12-16
+PO_MAGICO_CHECKPOINT:change/delivery — notícia e CPD explicitamente aprovados
+PO_MAGICO_DELTA_ADOPTED:textoaprovado sematribuição, cartazoriginal e preservação dohistórico
+ACTUAL_MODEL:Codex; identificador/reasoning específicos nãoexpostos
