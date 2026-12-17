@@ -10,6 +10,16 @@ const dist = path.join(root,'dist');
 const receipt = JSON.parse(fs.readFileSync(path.join(root,'docs/seo/static-build.json'),'utf8'));
 const site = load();
 const gallery = site.buildVideoGallery(site.youtubeCatalog);
+// New editorial news must be complete in each supported language.
+for (const item of site.siteContent.news) {
+  for (const lang of site.siteRoutes.languages) {
+    assert.equal(typeof item.title?.[lang], 'string', `Missing news title translation: ${item.date}/${lang}`);
+    assert(item.title[lang].trim(), `Empty news title translation: ${item.date}/${lang}`);
+    assert(Array.isArray(item.lines?.[lang]) && item.lines[lang].length > 0, `Missing news body translation: ${item.date}/${lang}`);
+    assert(item.lines[lang].every(line => typeof line === 'string' && line.trim()), `Empty news paragraph: ${item.date}/${lang}`);
+  }
+}
+
 for (const [file,expected] of Object.entries(receipt.artifacts || {})) {
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(dist,file))).digest('hex'),expected,'Generated SEO artifact modified; rebuild '+file);
 }
@@ -37,6 +47,13 @@ for (const page of receipt.pages) {
   assert.equal(resolved.lang,page.lang);
   assert.equal(resolved.year,page.year || 'all');
   for (const lang of site.siteRoutes.languages) assert(html.includes(`href="${site.siteRoutes.path(page.section,lang,page.year || '')}"`),'Missing language counterpart');
+  if (page.section === 'news' || page.section === 'home') {
+    const items = page.section === 'home' ? site.siteContent.news.slice(0,1) : site.siteContent.news;
+    for (const item of items) {
+      assert(text.includes(item.title[page.lang]), `Missing localized news title: ${page.path}/${item.date}`);
+      if (page.section === 'news') for (const line of item.lines[page.lang]) assert(text.includes(line), `Missing localized news paragraph: ${page.path}/${item.date}`);
+    }
+  }
   if (page.section === 'members') {
     for (const row of site.siteContent.members) assert(text.includes(row[1]),'Missing member '+row[1]);
     for (const row of site.siteContent.collaborators) assert(text.includes(row[0]),'Missing collaborator '+row[0]);

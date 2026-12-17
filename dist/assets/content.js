@@ -100,34 +100,66 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
   // Add new editorial items here in descending date order.
   news: [
   {
-  "date": "2026-12-16",
-  "title": "LACSM 2016: un encuentro que sembró las bases de la LAFMAT",
-  "image": "assets/lacsm-2016-lima-cartel.jpg",
-  "imageAlt": {
-    "es": "Cartel de la primera Conferencia Latinoamericana de Superconductividad y Magnetismo, LACSM 2016, celebrada en Lima, Perú, del 24 al 28 de octubre de 2016.",
-    "pt": "Cartaz da primeira Conferência Latino-Americana de Supercondutividade e Magnetismo, LACSM 2016, realizada em Lima, Peru, de 24 a 28 de outubro de 2016.",
-    "en": "Poster of the first Latin American Conference on Superconductivity and Magnetism, LACSM 2016, held in Lima, Peru, October 24–28, 2016."
+    "date": "2026-12-16",
+    "title": {
+      "es": "LACSM 2016: un encuentro que sembró las bases de la LAFMAT",
+      "pt": "LACSM 2016: um encontro que lançou as bases da LAFMAT",
+      "en": "LACSM 2016: a meeting that laid the foundations for LAFMAT"
+    },
+    "image": "assets/lacsm-2016-lima-cartel.jpg",
+    "imageAlt": {
+      "es": "Cartel de la primera Conferencia Latinoamericana de Superconductividad y Magnetismo, LACSM 2016, celebrada en Lima, Perú, del 24 al 28 de octubre de 2016.",
+      "pt": "Cartaz da primeira Conferência Latino-Americana de Supercondutividade e Magnetismo, LACSM 2016, realizada em Lima, Peru, de 24 a 28 de outubro de 2016.",
+      "en": "Poster of the first Latin American Conference on Superconductivity and Magnetism, LACSM 2016, held in Lima, Peru, October 24–28, 2016."
+    },
+    "lines": {
+      "es": [
+        "Hace diez años, del 24 al 28 de octubre de 2016, Lima acogió la primera Conferencia Latinoamericana de Superconductividad y Magnetismo, en la Universidad Nacional Mayor de San Marcos.",
+        "Allí surgió un núcleo de colaboración que, cuatro o cinco años después, daría forma a la LAFMAT como funciona hoy. El comité organizador reunió a investigadores que posteriormente serían fundadores de la red."
+      ],
+      "pt": [
+        "Há dez anos, de 24 a 28 de outubro de 2016, Lima recebeu a primeira Conferência Latino-Americana de Supercondutividade e Magnetismo, na Universidad Nacional Mayor de San Marcos.",
+        "Ali surgiu um núcleo de colaboração que, quatro ou cinco anos depois, daria forma à LAFMAT como funciona hoje. O comitê organizador reuniu pesquisadores que posteriormente seriam fundadores da rede."
+      ],
+      "en": [
+        "Ten years ago, from October 24 to 28, 2016, Lima hosted the first Latin American Conference on Superconductivity and Magnetism at Universidad Nacional Mayor de San Marcos.",
+        "A core collaboration emerged there that, four or five years later, would develop into LAFMAT as it operates today. The organizing committee brought together researchers who would later become founders of the network."
+      ]
+    }
   },
-  "lines": [
-    "Hace diez años, del 24 al 28 de octubre de 2016, Lima acogió la primera Conferencia Latinoamericana de Superconductividad y Magnetismo, en la Universidad Nacional Mayor de San Marcos.",
-    "Allí surgió un núcleo de colaboración que, cuatro o cinco años después, daría forma a la LAFMAT como funciona hoy. El comité organizador reunió a investigadores que posteriormente serían fundadores de la red."
-  ]
-},
   {
     "date": "2026-12-14",
-    "title": "XVIII Coloquio Venezolano de Polímeros 2026: encuentro científico en Maracaibo",
+    "title": {
+      "es": "XVIII Coloquio Venezolano de Polímeros 2026: encuentro científico en Maracaibo",
+      "pt": "XVIII Colóquio Venezuelano de Polímeros 2026: encontro científico em Maracaibo",
+      "en": "XVIII Venezuelan Polymer Colloquium 2026: a scientific meeting in Maracaibo"
+    },
     "image": "assets/polimeros-maracaibo-2026-participantes.jpg",
     "imageAlt": {
       "es": "Participantes del XVIII Coloquio Venezolano de Polímeros 2026 en Maracaibo.",
       "pt": "Participantes do XVIII Colóquio Venezuelano de Polímeros 2026 em Maracaibo.",
       "en": "Participants at the XVIII Venezuelan Polymer Colloquium 2026 in Maracaibo."
     },
-    "lines": [
-      "El XVIII Coloquio Venezolano de Polímeros se celebró los días 10 y 11 de diciembre de 2026 en Maracaibo, Venezuela. Según la información compartida por Blanca Rojas de Gascue, reunió a 217 participantes, de los cuales 171 asistieron presencialmente.",
-      "Las fotografías recogen presentaciones orales, sesiones de pósteres, intercambios científicos y el cierre del encuentro. La organización contó con la gestión del comité local de INDESCA y la junta directiva de ASOVENP.",
-      "En el cierre se reconoció a diez participantes: seis premios a mejores ponencias orales y pósteres y cuatro menciones especiales. Las personas distinguidas procedían de INDESCA (3), UDO (2), USB (2), ULA (1) e IVIC (2).",
-      "Información y fotografías compartidas con la red por Blanca Rojas de Gascue."
-    ],
+    "lines": {
+      "es": [
+        "El XVIII Coloquio Venezolano de Polímeros se celebró los días 10 y 11 de diciembre de 2026 en Maracaibo, Venezuela. Según la información compartida por Blanca Rojas de Gascue, reunió a 217 participantes, de los cuales 171 asistieron presencialmente.",
+        "Las fotografías recogen presentaciones orales, sesiones de pósteres, intercambios científicos y el cierre del encuentro. La organización contó con la gestión del comité local de INDESCA y la junta directiva de ASOVENP.",
+        "En el cierre se reconoció a diez participantes: seis premios a mejores ponencias orales y pósteres y cuatro menciones especiales. Las personas distinguidas procedían de INDESCA (3), UDO (2), USB (2), ULA (1) e IVIC (2).",
+        "Información y fotografías compartidas con la red por Blanca Rojas de Gascue."
+      ],
+      "pt": [
+        "O XVIII Colóquio Venezuelano de Polímeros foi realizado em 10 e 11 de dezembro de 2026, em Maracaibo, Venezuela. Segundo as informações compartilhadas por Blanca Rojas de Gascue, reuniu 217 participantes, dos quais 171 compareceram presencialmente.",
+        "As fotografias registram apresentações orais, sessões de pôsteres, intercâmbios científicos e o encerramento do encontro. A organização contou com a atuação do comitê local da INDESCA e da diretoria da ASOVENP.",
+        "No encerramento, dez participantes foram reconhecidos: seis prêmios para melhores apresentações orais e pôsteres e quatro menções especiais. As pessoas premiadas eram da INDESCA (3), UDO (2), USB (2), ULA (1) e IVIC (2).",
+        "Informações e fotografias compartilhadas com a rede por Blanca Rojas de Gascue."
+      ],
+      "en": [
+        "The XVIII Venezuelan Polymer Colloquium took place on December 10 and 11, 2026, in Maracaibo, Venezuela. According to information shared by Blanca Rojas de Gascue, it brought together 217 participants, including 171 attending in person.",
+        "The photographs document oral presentations, poster sessions, scientific exchanges and the closing of the meeting. The event was organized with the work of the INDESCA local committee and the ASOVENP board.",
+        "Ten participants were recognized at the closing: six awards for the best oral presentations and posters, and four special mentions. The recipients came from INDESCA (3), UDO (2), USB (2), ULA (1) and IVIC (2).",
+        "Information and photographs shared with the network by Blanca Rojas de Gascue."
+      ]
+    },
     "images": [
       {
         "src": "assets/polimeros-maracaibo-2026-cierre.jpg",

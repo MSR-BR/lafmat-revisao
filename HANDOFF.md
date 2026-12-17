@@ -425,3 +425,13 @@ PO_MAGICO_LAST_CHECKED:2026-12-16
 PO_MAGICO_CHECKPOINT:change/delivery — notícia e CPD explicitamente aprovados
 PO_MAGICO_DELTA_ADOPTED:textoaprovado sematribuição, cartazoriginal e preservação dohistórico
 ACTUAL_MODEL:Codex; identificador/reasoning específicos nãoexpostos
+
+
+## 16/12/2026 — correção de idiomas das notícias novas
+Usuário apontou que conteúdos novos não respeitavam EN/PT/ES. Corrigidas integralmente as duas notícias editoriais LACSM2016 e ColóquioMaracaibo: título e parágrafos separados por idioma; renderizador usa idioma da rota tanto emNews quanto no destaqueHome. Alttext já trilingue. Espanhol aprovado preservado, atribuição removida da notíciaLACSM continua ausente. Datas, estatísticas, imagens e demais conteúdos mantidos. Os checkpoints anteriores que aceitavam corpo editorial apenas espanhol estão superados: novas notícias devem ter as três traduções. Validador estático agora rejeita título/parágrafos faltantes ou vazios em qualquer idioma e confere texto efetivamente gerado na home eNews. Originais de títulos científicos e arquivo histórico importado preservados.
+PASS45páginas/3603referências, SEO57URLs/123regras, Analyticsmocks e integridade663arquivos. CandidatoLAFMAT-20261216-C5DA8E6067C8. Correção solicitada no site existente com publicação dentro da continuidade autorizada. Base/rollbackffad8ab/dpl_82JqkTh6AZ5hpEgJDTgdtsB5oaQE. Recibo final .cache/seo-monitoring/2026-12-16-news-i18n-release.json. Pasta principal~/Documents/Developer/lafmat web conformecatálogo. output/ preservado.
+PO_MAGICO_VERSION_USED:v20261111.001; método anteriormente carregado, divergência de origem registrada, sem alegar sincronização
+PO_MAGICO_LAST_CHECKED:2026-12-16
+PO_MAGICO_CHECKPOINT:change/delivery — correção trilingue
+PO_MAGICO_DELTA_ADOPTED:conteúdo novo trilingue obrigatório e verificação do HTML para evitar recorrência
+ACTUAL_MODEL:Codex; identificador/reasoning específicos nãoexpostos

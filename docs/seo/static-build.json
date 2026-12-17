@@ -4,13 +4,13 @@
   "publication": "Release state recorded in docs/seo/release-validation.md",
   "inputs": {
     "dist/assets/archive.js": "efada354bc26b7a0db113f36a8ae3a246a39a41da799573bb4785dd83b21902e",
-    "dist/assets/content.js": "61ba0adbd7552c1f6012e0eb9f44c2155294de3e726a96392f560b913d849a2e",
+    "dist/assets/content.js": "879d38ad30bc150220ce1533a4080da416af8e2b7e6387c6651d9318c5ff1dc9",
     "dist/assets/videos.js": "785a055569e0ee976177f36317e5a6051c2390c8fa2f423745a500e28b9c0b36",
     "dist/assets/video-gallery.js": "d8f7ee301323bf82a05c466eb734e0d675acce336ef5ede667cfc074a1388112",
     "dist/assets/i18n.js": "88db5673571ddd69de1e1571231f1375b195eabd028de786ad424e6471fe9833",
     "dist/assets/routes.js": "e1c878b75cda76b16fb088ece00ff43efb98358b89120399558f2314983e9544",
     "dist/assets/privacy.js": "1a2873abf013c74a9d6a1705dc10e5379a91f82ac8b8560bb61e9913f229d35f",
-    "dist/assets/site-render.js": "ba8a0d58f53477f1f6d1f2c0a3d89dbfd4b8003ea9aafe5d87380dff307a77e7",
+    "dist/assets/site-render.js": "512decd0f1487c769499335b59f485bf6d566479cb106d61fa34c72fefa53f38",
     "dist/assets/seo.js": "d2c2e94a5b8aaa315d3507e58d284f1cad4e84e3bd5953a21f85b35600015d2d",
     "dist/assets/analytics-config.js": "8a728b888d662f66187f7884737e10306fc3dd6072563f61b011e66990bdf2fc",
     "dist/assets/analytics-core.js": "729fc8cc1404d03fe6e55897c998a7c1bff9ee5a007fcfc0f860f836e85c25c6",
@@ -36,8 +36,8 @@
       "section": "home",
       "lang": "en",
       "year": null,
-      "sha256": "fa85986eca44b70f6ab0a0a131f8abc855edaa2facc6dc66c3717183f1401c2e",
-      "contentHash": "74355a61e9a7f414a6b46800edf0063156875badd9133a13a6378cc8b105868e",
+      "sha256": "2eea9b79667cbc00ad28a2f666ced1217fd3e1c7fa2f9a977725997738b5ca47",
+      "contentHash": "a334d89a43d0af6c740561176476fc2a617cc26d4e12a64c9c93841a6c679075",
       "lastmod": "2026-12-16"
     },
     {
@@ -46,7 +46,7 @@
       "section": "members",
       "lang": "en",
       "year": null,
-      "sha256": "16470559a970bf35242462a67b1cceac604cc8223db9da3a5aa3b65d44ddbaac",
+      "sha256": "c7e011bcaf684bda9cf27f8bf9d6721db1d065592734b53c6a1e7955afdac4b5",
       "contentHash": "b1e49040498b43c97505513653bc3a42e5f6a3a9e684f7def7740bf4c5f28331",
       "lastmod": "2026-11-24"
     },
@@ -56,7 +56,7 @@
       "section": "gallery",
       "lang": "en",
       "year": null,
-      "sha256": "82fe5063031f7ee87e2cf84943e69e06783d2394ddf3975b364b502ba62bca4b",
+      "sha256": "91a5f48390a0c9692a9693c6849621de59e4a1f74b663dca9c82fc8e356471ae",
       "contentHash": "c8c6b1e179ba6ab58f9c900ec4b79282fa8c2cf15918e43b7dce9e56438ccc03",
       "lastmod": "2026-12-14"
     },
@@ -66,7 +66,7 @@
       "section": "gallery",
       "lang": "en",
       "year": "2026",
-      "sha256": "40ddc305bb8e8aa9620df53b77566540329243d95ffb35f43d8c16598bf39936",
+      "sha256": "791179084a0167ce20de3c5e9e4721b0aee93f6ceb82e3e92eda54c4cba59d4a",
       "contentHash": "451f2dc6f3118fd4c898727f8460d5a224b35195a3047cbdceef930570a45afe",
       "lastmod": "2026-12-14"
     },
@@ -76,7 +76,7 @@
       "section": "gallery",
       "lang": "en",
       "year": "2025",
-      "sha256": "1d3ebe3154e002168d40fbd06933fd94f6b978483f1dddcdfcd8573e36a38fe1",
+      "sha256": "d93a1f3f0fbf8ffe18b2a9fe9331b5479310c7a3b45e01781089fe24ffb5a2ef",
       "contentHash": "e4e41f38d1ad88023fa9375135549d7f39aa257c153a45e56a92ab1878b19b3c",
       "lastmod": "2026-11-24"
     },
@@ -86,7 +86,7 @@
       "section": "gallery",
       "lang": "en",
       "year": "2024",
-      "sha256": "ccebee04ccca92f3e618f6a8af766dba26e8af5913412d7de72f084e349d2912",
+      "sha256": "e1e7dfaf7bbcd55021450cece921970adde51c0582399dbc011b5b0f529e3d01",
       "contentHash": "1aeee9087e56357759b538a244a993dd4b7e3b1c932cccb507d28ab0045500bc",
       "lastmod": "2026-11-24"
     },
@@ -96,7 +96,7 @@
       "section": "gallery",
       "lang": "en",
       "year": "2023",
-      "sha256": "2a84ec3c0e1dc0590375c8ae5f6e69e74a86813aee7acb819abe7a2b18b50c64",
+      "sha256": "79207cc45254e4b985264e01b84190606a8e2e91005bdb7df3e64eb2464c6d03",
       "contentHash": "4a894abab8bcfc1281d903812605714027af93899de89862fc947f679e5655b4",
       "lastmod": "2026-11-24"
     },
@@ -106,7 +106,7 @@
       "section": "gallery",
       "lang": "en",
       "year": "2022",
-      "sha256": "7f917f72053dfd672017437a8effc7a211385f1dd005fa6fbd4b1570bad704c8",
+      "sha256": "faa3ca5541455bb8dfd01e32eef29c8404475c8205c3064e9e7406a20a658078",
       "contentHash": "8462ffee1e811790ddcb2bc4b65dbe96f0d69b40f63dc49371dcd85ada23c658",
       "lastmod": "2026-11-24"
     },
@@ -116,7 +116,7 @@
       "section": "gallery",
       "lang": "en",
       "year": "2021",
-      "sha256": "ce5b9452cc652a4876514c25419a5f70962e70e1fa20576342db6542120f95b8",
+      "sha256": "710a33d992497740ee6d94c968f0f6f6c793171c6958f9401120b7911866d9dc",
       "contentHash": "d7961d265a0522966218d2deebfd4c461ee958b7f8ca4d2869007cc39869e0f5",
       "lastmod": "2026-11-24"
     },
@@ -126,7 +126,7 @@
       "section": "gallery",
       "lang": "en",
       "year": "2020",
-      "sha256": "4776bb3d1535a8077bf58918e1958762056fd31298002087afccc216a03f42b1",
+      "sha256": "cdc94bc508d2daa05f43882f10e1affd1fa62100f2c407def62e7df2b70be325",
       "contentHash": "da9a6b794a118ec23368dcdc49a907fb9ec54aee91bca5404468b77face389ba",
       "lastmod": "2026-11-24"
     },
@@ -136,8 +136,8 @@
       "section": "news",
       "lang": "en",
       "year": null,
-      "sha256": "fcbe5923425bde8b59c12a58e738813820b29bd705d7497bc136a2a1294e4d85",
-      "contentHash": "8ebd21a2b174b4967a73e78964c6fbce51eb653607075b08c5c312fd7fb83c7a",
+      "sha256": "e90df25e5de141947e794acd83e6b6b4b72ed23aa07c377987d52e7f3a6beb62",
+      "contentHash": "47f1e49fa082b6882ece722714fe0e0317f30b7920424fecc67f80ab6640bf75",
       "lastmod": "2026-12-16"
     },
     {
@@ -146,7 +146,7 @@
       "section": "seminars",
       "lang": "en",
       "year": null,
-      "sha256": "90f510d51ebb037c570ac4aa98ef22cf427b2ec9d3a353b6c9b4dc7ace0cb808",
+      "sha256": "76a2fe962da8f1c3637c53948557b97e099fcfcde385ff3ee8da0fe548caea97",
       "contentHash": "c1e809b193ab365b059fbbcc18dc3682b11901350373353f964d55efe65b7fc2",
       "lastmod": "2026-12-14"
     },
@@ -156,7 +156,7 @@
       "section": "conferences",
       "lang": "en",
       "year": null,
-      "sha256": "90fe120f69f53d24995d26d7cda0a655a3865f97e38a9db5b8d8c2b62c4a8bbf",
+      "sha256": "b740cfdc9d9f84123390078f7f707763107837bc2a764bd0736a5e251153b8e4",
       "contentHash": "fcb8082d8518a13122d68cd99912034e92ec7d28ea2a8c6ea64d9b9d440de461",
       "lastmod": "2026-11-24"
     },
@@ -166,7 +166,7 @@
       "section": "contact",
       "lang": "en",
       "year": null,
-      "sha256": "18f0dfdd02b7eed0c6a11ff77f7b856c387db1ec5bbbf630dfeaf63eec9642b3",
+      "sha256": "2791eb31b6405c11624df37136e7cd378b3b8834d24351c8f15e982c7b0bc571",
       "contentHash": "b8869637e77e3295d397c4c3c218f859846b2582c27966ec250f348d1617faab",
       "lastmod": "2026-11-24"
     },
@@ -176,7 +176,7 @@
       "section": "privacy",
       "lang": "en",
       "year": null,
-      "sha256": "8ad83bb54cea2d126e817fb8c15411fe77732028363f17426e0e853a3f96588e",
+      "sha256": "7a39fb7f67e5bde2fe13c58715ce9f0fab3c7226943b7c6efa6048b9f65b16ec",
       "contentHash": "8e3371a10e82d2633b5ec2c35d779ba835c436440318300e24b85fafd0e7a7b3",
       "lastmod": "2026-11-24"
     },
@@ -186,8 +186,8 @@
       "section": "home",
       "lang": "pt",
       "year": null,
-      "sha256": "4dcf18d864fd9b761b995849e66a183dda9ad003d3a8cbd6a8b838ea285847a7",
-      "contentHash": "3c0f5b656222e0707dbd303c930974411ed0849cc3d27018e83e1f73965c58f7",
+      "sha256": "d4233b0cc1c6617b9b7c33d25c2ac17bb80c11b90dcc34e5326f39785beea1b6",
+      "contentHash": "c63aa08795ff2fb250c2f9891babcf2acdc9ff311143f4b84e17167f46f2538d",
       "lastmod": "2026-12-16"
     },
     {
@@ -196,7 +196,7 @@
       "section": "members",
       "lang": "pt",
       "year": null,
-      "sha256": "ad77887b724e99a081671071f8fe9374f5067c073b57119cea8b21825c1a09e8",
+      "sha256": "12df7995d47fd5352da925456313b81c26894ea2d7fcbda5799ee71cf1768963",
       "contentHash": "7f4c354214809a277ea8d66831621f331baf0aca5d87b68ab3ebd9bdefc52aad",
       "lastmod": "2026-11-24"
     },
@@ -206,7 +206,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": null,
-      "sha256": "053a935b37f76508b120649ecb0c4c2d2687c846f82fdbbcd7320d8012543192",
+      "sha256": "9a22ccc06e73e4c6b94619c8f009b403c49dc557b1f82fde2cd8cc3fee74e0e6",
       "contentHash": "f1d1bcdbddfa886d62f7b0451595fe86ed125290358f94d3a771bfdfbb3e1e96",
       "lastmod": "2026-12-14"
     },
@@ -216,7 +216,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": "2026",
-      "sha256": "7613ddd7ae045248598e6cc20cb94c23bde64afe40b088819709892ad875c9dd",
+      "sha256": "b261fce5ea5c2b6047e8cb74e7ad47fa7b2bd626182ee3a04becebd96155abf4",
       "contentHash": "ef977f5af6fdabc351ba4b4d8106925953c7fdbba53d53018e2d7d8853a805fd",
       "lastmod": "2026-12-14"
     },
@@ -226,7 +226,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": "2025",
-      "sha256": "ae76f18e387f3b59d622de910e743803c08919e4f7a7bb282ad5cfb675897f54",
+      "sha256": "3a79385b5544aa3b8c046dfa6d72f2e96e200baf20454397e40a892237f15b1a",
       "contentHash": "c2ee6d5a9095a9d8776e129a6f31a1411ac9ad061c65b934dcd915863972574c",
       "lastmod": "2026-11-24"
     },
@@ -236,7 +236,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": "2024",
-      "sha256": "da145246e6a4a2905e7ba87dfae744be1a10ea7e899a9cdd5d328098fd3129a0",
+      "sha256": "b61d9a5da0f6eb280284893b37fbcf221fd86e78adc61088cb176a4f113efc7b",
       "contentHash": "a4f69319204fcf2ae831fdaf030823bcfe79d73ed529368229a01f1db9601804",
       "lastmod": "2026-11-24"
     },
@@ -246,7 +246,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": "2023",
-      "sha256": "412e793066f91a85ec82e91ccd988f378df963f5904678e24a204d2be9024fe6",
+      "sha256": "6cc2142caacc4f3dd08827c69cb66973431586fc86b746ae7c250cf083a3780a",
       "contentHash": "2204f881bfb9de46cc7a01a9961a61af46dbd15d034f905fdc35493c89e2e9e1",
       "lastmod": "2026-11-24"
     },
@@ -256,7 +256,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": "2022",
-      "sha256": "63df54f6f7c8b15adce2429a4f004edc3c221aae59ae414a266e96bd414e90e7",
+      "sha256": "da5b1ef202953321a18115b47d35f15825a566e7fd32f271c063ee21b9e68d91",
       "contentHash": "24499427e3991159557b6bbfe5aeb974043d433e30973fb2728a01bba0f46310",
       "lastmod": "2026-11-24"
     },
@@ -266,7 +266,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": "2021",
-      "sha256": "1679ef08c41a54b18c4b251d6c0f16463a2547b8ff82be7b18a881630c81e2fb",
+      "sha256": "1951af11ace9490580470048adaa9d156bfa4dbc7da6e9b59a6ceb67cd095432",
       "contentHash": "f274075d3071b64f6259154861ec8e288ef15af05538b15c62abe75b1097af88",
       "lastmod": "2026-11-24"
     },
@@ -276,7 +276,7 @@
       "section": "gallery",
       "lang": "pt",
       "year": "2020",
-      "sha256": "fdb952de35e493a707165645297b278306bbcf0db8d3a870370127820db59582",
+      "sha256": "59dbb4c3bb33c62d7856a491b01a892b172ce92a027fab8c250d2be026f131e6",
       "contentHash": "41eb15bdf9f79324cac13a4e99b63a887b2245dd436aadb7b9ca0a9359250324",
       "lastmod": "2026-11-24"
     },
@@ -286,8 +286,8 @@
       "section": "news",
       "lang": "pt",
       "year": null,
-      "sha256": "0b6bebce3e2ecb2a9e8f7aef79100ea5545a8f4c0f9e290c9a2890bb0c996483",
-      "contentHash": "ce8b0f751b8b805eaa1660d1a652de782711e7924a37df812d828cac3dae5301",
+      "sha256": "f06fa074d460d6dd13478aefefd5627918e6f78c29d1aed6082a6c6f743d1916",
+      "contentHash": "ef4a0a694db2665d16591d79fca69f97908d3762c9ed77b6991fc10fec9d3dd6",
       "lastmod": "2026-12-16"
     },
     {
@@ -296,7 +296,7 @@
       "section": "seminars",
       "lang": "pt",
       "year": null,
-      "sha256": "a1178fc215dd538d04a69cb604612ff9a69dbf78022fd5b802adaedcb850cf77",
+      "sha256": "b53eecd17de8e843c3de8fa06946a23112ae7b9f39b11dd9e008cffb6ee1bfc7",
       "contentHash": "6125debed69d98f55e352b6b91ee01c1c40398d3e08ae1d99d929d180bbfb272",
       "lastmod": "2026-12-14"
     },
@@ -306,7 +306,7 @@
       "section": "conferences",
       "lang": "pt",
       "year": null,
-      "sha256": "defe671bc1350285a069ee91f50cbb1ad12ac0da8522e96272556fd847216af4",
+      "sha256": "45c599e32916be8321b32a8dcbb5feb49727539ec78aba9de6df694b45cd506f",
       "contentHash": "4360d1836bd8a719ae3a18935b1055e778d9635e51ec09fd05d97617e27c12c8",
       "lastmod": "2026-11-24"
     },
@@ -316,7 +316,7 @@
       "section": "contact",
       "lang": "pt",
       "year": null,
-      "sha256": "fabe3ab4c1188c30d120c75b79a2e106132d78e23f3348a822a7553757c23536",
+      "sha256": "94ac3d81cc4c261497445aaf2f2a1e7594e8873bbe9cde57b7628c39ea0d3058",
       "contentHash": "2029e9f1300c510362d0dd9652db0b64b219b58a5b8829cea50b06ffdceaf2c8",
       "lastmod": "2026-11-24"
     },
@@ -326,7 +326,7 @@
       "section": "privacy",
       "lang": "pt",
       "year": null,
-      "sha256": "0deba3afaa66c40f92f89ce32e6808644e97e190fccd5fbcdf746bbb894c34cc",
+      "sha256": "847e229ddabf6f1b92843e08b87a5dbb73ab0cbbc9fd74c39d9de1db9174059b",
       "contentHash": "00be1e504e1dceefc9f787da6bac6b75926ca6a13059e4fcec51cff37056fa2a",
       "lastmod": "2026-11-24"
     },
@@ -336,7 +336,7 @@
       "section": "home",
       "lang": "es",
       "year": null,
-      "sha256": "cdd7dd6067ccc099a90627cf8fb1013661062f776ab6d21a43989054743f6aaf",
+      "sha256": "8a87e8b7b996f48e956bac930d1962a335296220b638fab2a21d2c04d52bba31",
       "contentHash": "08f7f46395400bb7cda97289727e498345c6e6bd56bc48c49e0b3096df28c2a6",
       "lastmod": "2026-12-16"
     },
@@ -346,7 +346,7 @@
       "section": "members",
       "lang": "es",
       "year": null,
-      "sha256": "140e687b0f2948bef08ddb88066a238c1c8685912eed761a7ac9d28d4cb2ae9e",
+      "sha256": "327d95001c1342053b20c801b6f1d36428bbf67590d27bf6ddd98de3f38f7e7c",
       "contentHash": "a3394a4f320938fac97781e220ac9487d4e67271ade86bc9c113a7e064f1bed8",
       "lastmod": "2026-11-24"
     },
@@ -356,7 +356,7 @@
       "section": "gallery",
       "lang": "es",
       "year": null,
-      "sha256": "4e18d550068c7171fd9139c223cc754e92feecb0bea775a3021c5a17a52d41ac",
+      "sha256": "6ed77a13d0dc49c49a13f52e073ba6a58ae5fdaf391b7a11dadc124023605086",
       "contentHash": "9f89d14376e3c3e4488a8bd1334b54dbab48504c3b747bc8a8c7883084a743e2",
       "lastmod": "2026-12-14"
     },
@@ -366,7 +366,7 @@
       "section": "gallery",
       "lang": "es",
       "year": "2026",
-      "sha256": "a500a2feed0aadce6158640963290f6f1bcef695cdbe6f35791392d3dddbf2bb",
+      "sha256": "027534b7c1359422ee38f278364dde9de299a0e5cab78d61a668221886620377",
       "contentHash": "71e18d54f78c329f6c3abac162a9501ba0588325bbdb782e1ef804d92d3c350c",
       "lastmod": "2026-12-14"
     },
@@ -376,7 +376,7 @@
       "section": "gallery",
       "lang": "es",
       "year": "2025",
-      "sha256": "1ae1ab4d8bb3dee9808203ef902d45334ebbdda39c769f7ec0c29fa2b3660920",
+      "sha256": "a4c40b97aa1976d17d61fb95764bd07fa968cf1c6b20711e361066c985a8174d",
       "contentHash": "c85dcdcafd7382a13f5f73f0baa62ab1ef47d94a21ff14f98bbeca62187de9a1",
       "lastmod": "2026-11-24"
     },
@@ -386,7 +386,7 @@
       "section": "gallery",
       "lang": "es",
       "year": "2024",
-      "sha256": "9c223fdd64295bf18667d49ca019448f35d24652367d7b948af9adce47fda5b6",
+      "sha256": "5f850938ea6f97567b1d9aac2809445402146a6458c6e334797587ae8973a1f5",
       "contentHash": "45edf0c8572dedeaad24ec20de037ff6776beca852db76d184a6db568e9dec68",
       "lastmod": "2026-11-24"
     },
@@ -396,7 +396,7 @@
       "section": "gallery",
       "lang": "es",
       "year": "2023",
-      "sha256": "4c1c4684ac08512a86a6b21c1a50b7a5f52b33ce121b1421324cdc8b77f00abe",
+      "sha256": "f4e0ae25c45370f832a8729adf4acd3ab685d3de208ca9a0670f10a7b64a366c",
       "contentHash": "af151ee370dd1df9f02f165ee9857b0bcbff85b6f01bdea12f2c9638b9f47670",
       "lastmod": "2026-11-24"
     },
@@ -406,7 +406,7 @@
       "section": "gallery",
       "lang": "es",
       "year": "2022",
-      "sha256": "835bc99039517e8a58d63d29f37d04157c2921ca502c0f08c03e8e2bfb011713",
+      "sha256": "bb4c9a751aed2a5c9d071beaac5390adad9afa1a01ced4e2a67715cbdb3b0464",
       "contentHash": "b7a5611eeb0e6619a1c4438a933ef71cab0ce9328d4360b1024b0df2b48b18c4",
       "lastmod": "2026-11-24"
     },
@@ -416,7 +416,7 @@
       "section": "gallery",
       "lang": "es",
       "year": "2021",
-      "sha256": "3f7138e288b3ca16ad78d17e1c220671644ab9352b2a95cfc674496dea728963",
+      "sha256": "4747606e2db28ef28a8b0d9cd6c167aeafc46f3eb4d78209fa2c60a8cc3bb1ac",
       "contentHash": "65c613c824bab07fa685191be63a9f95091b944bad6a44cc8aaeb49f5e778893",
       "lastmod": "2026-11-24"
     },
@@ -426,7 +426,7 @@
       "section": "gallery",
       "lang": "es",
       "year": "2020",
-      "sha256": "5c3e9113d38c07eb67cd2122846cacb5a2db34baa0f3cf027d8436d739df46a1",
+      "sha256": "737a17d1a15ba5f73eaf37f77e035bd027c5e45e1d87c96e7a0cf705731e677a",
       "contentHash": "924c1e0936cbd89845a7a09b11109ede462ee4b5f8861e20c1f9033aadc3b7c6",
       "lastmod": "2026-11-24"
     },
@@ -436,7 +436,7 @@
       "section": "news",
       "lang": "es",
       "year": null,
-      "sha256": "5a4e3717798e3445250531ba99d95ae49f954bc945d2331bd190915ad81e18bb",
+      "sha256": "2d5d86daf74d34ad4dda1e536e9f17a1e5263709a84a06fe981938366ecb1384",
       "contentHash": "87b940214bd80266ea1a38042c80a0c6da4de0745bacb79c9b5f4d6025db12de",
       "lastmod": "2026-12-16"
     },
@@ -446,7 +446,7 @@
       "section": "seminars",
       "lang": "es",
       "year": null,
-      "sha256": "a24620431363229501451b9396ebc2aa4c34abfc0eebf1a7b1679b871f485858",
+      "sha256": "7cf16964340eef86cd19bf94857ecbd5fd1840d46412120c882a2bbb56467fdb",
       "contentHash": "27ba7d995434191084034b90b422e965ead5e73c236bb3c1a7b0b0979019119b",
       "lastmod": "2026-12-14"
     },
@@ -456,7 +456,7 @@
       "section": "conferences",
       "lang": "es",
       "year": null,
-      "sha256": "7b8fd872da4cbfa425e94ae9b65a30a07502ffa55f323e96e35c80d6847c66fe",
+      "sha256": "e35ee20c3200f2d42b56c7e61b9a089c13a88c8f25655080dc4ba565c151faa6",
       "contentHash": "8669ea99dda6d64e6955ba4ca736cb17dcdafbb498fb02ae684cfab3837fd978",
       "lastmod": "2026-11-24"
     },
@@ -466,7 +466,7 @@
       "section": "contact",
       "lang": "es",
       "year": null,
-      "sha256": "e0266931cde46706dea6967d7dbeb63985c3823264e1a9ef59b392796e2ca655",
+      "sha256": "3963eef7e30748741ab5f04f91221a1c3ca8a29be77a0ef0208d8c31bb16e1d3",
       "contentHash": "b1c27aedd8d16c738275c7d452f73f93575c7d706dd6baec3c968177f85bd986",
       "lastmod": "2026-11-24"
     },
@@ -476,7 +476,7 @@
       "section": "privacy",
       "lang": "es",
       "year": null,
-      "sha256": "adaa60cd0d6433d9a89659c8d7531ceacd1514be0e6c485442a3d094d34980cb",
+      "sha256": "f8f561a657183c5d4e0f999b72d9a0ee4ea2943264c0ed4cc51e712c35f73ad7",
       "contentHash": "fda3383e0564c6086ff357b12b92f7b4930a6f76702f8e7dd0f35121ee867896",
       "lastmod": "2026-11-24"
     }

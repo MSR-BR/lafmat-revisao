@@ -29,7 +29,7 @@ function currentFlyer(next) {
   return `<img src="${esc(banner.image)}" alt="${esc(banner.alt?.[state.lang] || t.flyer)}" width="1600" height="900">`;
 }
 
-const newsItems = () => [...data.news, ...archive.news];
+const newsItems = () => [...data.news.map(item => ({...item, title:item.title[state.lang], lines:item.lines[state.lang]})), ...archive.news];
 const featuredNews = {
   pt:'LAFMAT na China: fortalecendo a cooperação científica internacional',
   en:'LAFMAT in China: strengthening international scientific cooperation',
