@@ -1,6 +1,6 @@
 window.youtubeCatalog = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:30:56.298394+00:00",
+  "updatedAt": "2026-12-21T16:56:15.787449+00:00",
   "channels": [
     {
       "id": "UC6WvDFTjgFk3Q35q4mpaL0g",
@@ -14,6 +14,26 @@ window.youtubeCatalog = {
     }
   ],
   "videos": [
+    {
+      "id": "QPVn6XOgI3Q",
+      "title": "Tema: Decoding spatial-functional Dynamics in Complex systems | Dra. Mercedes B. Muwanguzi",
+      "channelId": "UCfiQBBY25mMqY4seHB_fCmg",
+      "publishedAt": "2026-12-19T15:09:41+00:00",
+      "publishedDate": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=QPVn6XOgI3Q",
+      "duration": 4804,
+      "image": "assets/video-thumbnails/QPVn6XOgI3Q.jpg"
+    },
+    {
+      "id": "mZwE_6RiHaI",
+      "title": "Tema: Decoding spatial-functional Dynamics in Complex systems | Dra. Mercedes B. Muwanguzi",
+      "channelId": "UC6WvDFTjgFk3Q35q4mpaL0g",
+      "publishedAt": "2026-12-19T15:06:11+00:00",
+      "publishedDate": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=mZwE_6RiHaI",
+      "duration": 4804,
+      "image": "assets/video-thumbnails/mZwE_6RiHaI.jpg"
+    },
     {
       "id": "K4UfOmHDAuo",
       "title": "Tema: Efecto de la estructura de la red porosa y del atrapamiento ... | Gema M. Zambrano Baque",
