@@ -70,9 +70,9 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
 2026-12-19|Mercedes B. Muwanguzi|Decoding spatial-functional Dynamics in Complex systems|Cavendish Laboratory, University of Cambridge, UK|Lucía Nitsch
 2026-12-26|||||christmas
 2027-01-02|||||newYear
-2027-01-09|Ismardo Bonalde||Instituto Venezolano de Investigaciones Científicas, Venezuela|José Fermín
+2027-01-09|Ismardo Bonalde|Contribuciones a la superconductividad no convencional y la física de electrones fuertemente correlacionados|Instituto Venezolano de Investigaciones Científicas, Venezuela|José Fermín
 2027-01-16|Deliang Zhang|Solid-state recycling of metals: science, technology and commercialization|Northeastern University, Shenyang, China
-2027-01-23|Nestor Haberkhorn||Instituto Balseiro, Argentina|Leandro Tosi|pending
+2027-01-23|Tilek Kuanyshbekov|Graphene-Based Functional Materials: Synthesis, Characterization, and Advanced Applications|Eurasian National University, Kazakhstan
 2027-01-30|Brian Cantor|Complexity in Multicomponent High-Entropy Cantor Alloys|University of Oxford, United Kingdom|Stuart Holmes
 2027-02-06|Darwin Putungwan|Twist and change: The role of twistronics in photocatalytic water splitting|University of the Philippines, Los Baños, Philippines
 2027-02-13|Xiaoli Zhao|Multiscale Regulation of Phase Transformations and Deformation Mechanisms in Metastable Titanium Alloys|Northeastern University, China
@@ -94,7 +94,7 @@ GT|Lucía Nitsch Velásquez|Universidad de San Carlos de Guatemala`.split('\n').
 2027-06-05|||||invited|Felipe Mondaca
 2027-06-12|||||invited|Felipe Mondaca
 2027-06-19|||||centralAmerica|Carlos Rudamas
-2027-06-26|||||open
+2027-06-26|Nestor Haberkhorn||Instituto Balseiro, Argentina|Leandro Tosi|pending
 2027-07-03|||||open
 2027-07-10|||||reserved`.split('\n').map(row => row.split('|')),
   // Add new editorial items here in descending date order.
