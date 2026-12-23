@@ -36,6 +36,12 @@ const featuredNews = {
   es:'LAFMAT en China: fortaleciendo la cooperación científica internacional'
 };
 
+function seasonalGreeting() {
+  const banner = data.seasonalBanner;
+  if (!banner || today() < banner.start || today() > banner.end) return '';
+  return `<div class="home-flyer"><img src="${esc(banner.image)}" alt="${esc(banner.alt[state.lang])}" width="1672" height="941"></div>`;
+}
+
 function home() {
   const next = nextEvent();
   const item = newsItems()[0];
@@ -61,7 +67,7 @@ function home() {
       </a>
       ${item ? `<a href="#news/item-0" class="highlight"><span class="highlight-icon" aria-hidden="true">▤</span><span><span class="kicker">${t.latest}</span><strong>${esc(newsTitle)}</strong></span><span class="arrow" aria-hidden="true">→</span></a>` : ''}
     </section>
-    ${flyer ? `<a class="home-flyer" href="#seminars">${flyer}</a>` : ''}
+    ${seasonalGreeting() || (flyer ? `<a class="home-flyer" href="#seminars">${flyer}</a>` : '')}
     <section class="about section" id="about"><div><h2>${t.about}</h2>${paragraphs(state.lang === 'en' ? archive.homeEnglish : t.aboutText)}</div>
       <div id="institutional-video" tabindex="-1"><h3>${t.watchVideo}</h3><video controls playsinline preload="metadata" src="assets/lafmat.mp4" aria-label="${t.watchVideo}"></video></div>
     </section>

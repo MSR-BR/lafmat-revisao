@@ -1,4 +1,14 @@
 window.siteContent = {
+  seasonalBanner: {
+  "start": "2026-12-23",
+  "end": "2027-01-06",
+  "image": "assets/lafmat-boas-festas-2026-2027.png",
+  "alt": {
+    "pt": "LAFMAT deseja Boas Festas e um feliz 2027: ciência que conecta. Cartaz com mensagens em português, espanhol e inglês, árvore de Natal inspirada em estruturas moleculares e mapa da América Latina.",
+    "es": "LAFMAT desea Felices Fiestas y un feliz 2027: ciencia que conecta. Cartel con mensajes en portugués, español e inglés, árbol de Navidad inspirado en estructuras moleculares y mapa de América Latina.",
+    "en": "LAFMAT wishes you Season’s Greetings and a happy 2027: science that connects. Poster with greetings in Portuguese, Spanish and English, a Christmas tree inspired by molecular structures and a map of Latin America."
+  }
+},
   // Add the supplied flyer here with its corresponding date and a description.
   weeklyBanner: {
     date: '2026-12-19',

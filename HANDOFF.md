@@ -445,3 +445,12 @@ PO_MAGICO_LAST_CHECKED:2026-12-23
 PO_MAGICO_CHECKPOINT:change/delivery — agenda2027fornecida
 PO_MAGICO_DELTA_ADOPTED:alterações mínimas da lista, verificação das três versões
 ACTUAL_MODEL:Codex; identificador/reasoning específicos nãoexpostos
+
+
+## 23/12/2026 — boas festas aprovado
+Usuário pediu cartaz festivo, exigiu prévia e aprovou a imagem mostrada com “esta ótimo”. Imagemgerada trilingue aprovada copiada semedição para assets/lafmat-boas-festas-2026-2027.png. Home exibe23/12–06/01; descriçãoEN/PT/ES, semlinkenganoso para seminário. Depois encerraautomaticamente. CartazMercedes histórico e agenda/vídeos preservados. PASS45páginas/3603referências,SEO57/123,Analyticsmocks,666arquivos e limites de datas/idiomas. Base/rollbackde93020/dpl_29ZqMXwPyVM86jqWpXjWsRVeUGzt. CandidatoLAFMAT-20261223-BA615313FDC5; recibo .cache/seo-monitoring/2026-12-23-holidays-release.json. Publicaçãoautorizada apósprévia, main/Vercel/lafmat.com.
+PO_MAGICO_VERSION_USED:v20261111.001; método carregado, divergência de origem previamente registrada
+PO_MAGICO_LAST_CHECKED:2026-12-23
+PO_MAGICO_CHECKPOINT:delivery — cartazaprovado
+PO_MAGICO_DELTA_ADOPTED:préviaantespublicar, arteaprovada e expiraçãosazonal
+ACTUAL_MODEL:Codex; identificadorespecífico nãoexposto
