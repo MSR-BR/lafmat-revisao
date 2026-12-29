@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "buildDate": "2026-12-23",
+  "buildDate": "2026-12-29",
   "publication": "Release state recorded in docs/seo/release-validation.md",
   "inputs": {
     "dist/assets/archive.js": "efada354bc26b7a0db113f36a8ae3a246a39a41da799573bb4785dd83b21902e",
@@ -146,9 +146,9 @@
       "section": "seminars",
       "lang": "en",
       "year": null,
-      "sha256": "b7e7e375bef053c269a4fa01918a940a9782c917e2efef0d3165955cc156fae0",
-      "contentHash": "29d08fd553cca191b5bcfc876e73c871c18097d76c131d438821df389cb81d5a",
-      "lastmod": "2026-12-23"
+      "sha256": "4ac9932d27bd9e9ba41dc88767040a8eeaaffabc0f5700baa3500125e918e799",
+      "contentHash": "a1cfa86271577af8c71ff28c88f891a70d5410b22c6b354316377407b392b30b",
+      "lastmod": "2026-12-28"
     },
     {
       "path": "/conferences/",
@@ -296,9 +296,9 @@
       "section": "seminars",
       "lang": "pt",
       "year": null,
-      "sha256": "ed83366e1df25105e8430184ab02a42fb9f0b36fc3a426d5ded8e265bad8fab3",
-      "contentHash": "f4b574ff4010c550381f91cd0a24f44cdb0bc3a4bed334936f084304db653453",
-      "lastmod": "2026-12-23"
+      "sha256": "4b772c41f8d074cd2b0198be0be1f7a6af8f2b3d1ed47f2994ff7457a1db5353",
+      "contentHash": "366ae5323bd38c4492dabd51e135c686ac13f1f4b12a8eb4d3b7b219ff4b390b",
+      "lastmod": "2026-12-28"
     },
     {
       "path": "/pt/conferences/",
@@ -446,9 +446,9 @@
       "section": "seminars",
       "lang": "es",
       "year": null,
-      "sha256": "a84a28a8b68c78b7f4f497f571a89a3313e3e4f8caa168efe24fb3362f85e84f",
-      "contentHash": "fd22ab7b13c20cc8f3d6d500b0b5f15a87de0ed035a827013c20fffd401ffd8f",
-      "lastmod": "2026-12-23"
+      "sha256": "cceb0b4fda6e932ca2ba19bf2dccc8a11b3b4ea5a0f55bd7b476dfc19d9501ec",
+      "contentHash": "969709fd5349229760ca0003913d4dd43dd183e93564e69724533e63edc1e3b3",
+      "lastmod": "2026-12-28"
     },
     {
       "path": "/es/conferences/",
@@ -482,7 +482,7 @@
     }
   ],
   "artifacts": {
-    "sitemap.xml": "d11569e326f842db579472898cc7bdb7ef64c13e29ebaa2fffa2958ecfe169d1",
+    "sitemap.xml": "4551a065f897f85e4f7dffb0cbf547e2f141d75d1000415ccb334076a4a3baa2",
     "robots.txt": "da4383f8ded09f1badc5c33210de5fa28d56027f56910bbf88a6c669004c4f28"
   }
 }
